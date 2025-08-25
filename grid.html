@@ -1,0 +1,80 @@
+<style>
+    .header,.footer{
+        background-color: aqua;
+        display: grid;
+        justify-content: center;
+        align-items: center;
+        height: 50px;
+    }
+    .middle{
+        display: grid;
+        grid-template-columns: 1fr 3fr;
+        height: 300px;
+        
+    }
+    .one{
+        background-color: yellow;
+        display: grid;
+        justify-content: center;
+        align-items: center;
+        color: white;
+    }
+    .two{
+        background-color: blueviolet;
+        display: grid;
+        color: white;
+    }
+    .img{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        
+    }
+    .ima1{
+        background-color: bisque;
+        display: grid;
+        border: solid black 2px;
+        justify-content: center;
+        align-items: center;
+        color: black;
+    }
+    .ima2{
+        background-color: aquamarine;
+        border: solid black 2px;
+        display: grid;
+        justify-content: center;
+        align-items: center; 
+        color: black;   
+    }
+     .ima3{
+        background-color: bisque;
+        display: grid;
+        border: solid black 2px;
+        justify-content: center;
+        align-items: center;
+        color: black;
+    }
+    .art{
+        display: grid;
+        border: solid black 2px;
+        justify-content: center;
+        align-items: center;
+        color: black;
+    }
+</style>
+
+<div class="main">
+    <div class="header">header</div>
+    <div class="middle">
+        <div class="one">aside</div>
+        <div class="two">
+            <div class="art">article</div>
+            <div class="img">
+            <div class="ima1" >Image</div>
+            <div class="ima2">Image</div>
+            <div class="ima3">Image</div>
+            </div>
+        </div> 
+    </div>
+    <div class="footer">footer</div>
+
+</div>
